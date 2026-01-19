@@ -55,10 +55,14 @@ st.markdown("""
     header {visibility: hidden;}
     .stDeployButton {display: none;}
     div[data-testid="stMetric"] {
-        background-color: #f0f2f6;
+        background-color: #262730;
         border-radius: 8px;
         padding: 10px 15px;
         border-left: 4px solid #1f77b4;
+    }
+    div[data-testid="stMetric"] label {
+        color: #FAFAFA !important;
+        font-weight: 600 !important;
     }
     .stAlert {padding: 0.5rem 1rem; margin: 0.25rem 0;}
 </style>
